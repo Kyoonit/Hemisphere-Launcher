@@ -1,0 +1,48 @@
+Hemisphere Launcher
+Copyright (c) 2026 Hemisphere SMP. All rights reserved.
+
+The Hemisphere Launcher ("the Software") is proprietary software. Its source code is not published. This repository
+only distributes its installer, its update files, the files it downloads (news and the mod pack list) and its
+description.
+
+1. What you may do
+
+   You may download the Software from this repository's Releases page, install it on your own computers and use it,
+   free of charge, to play Minecraft: Java Edition, mainly on the Hemisphere SMP server.
+
+2. What you may not do
+
+   Without written permission from Hemisphere SMP, you may not:
+   - publish, share, sell, rent or host the Software, its installer or its update files anywhere else;
+   - modify, decompile, disassemble or reverse engineer the Software, except where the law allows it despite this
+     restriction;
+   - remove or change its copyright and trademark notices;
+   - use the Hemisphere name, logo or pictures for another product, or in a way that suggests Hemisphere SMP
+     approves it.
+
+3. Minecraft
+
+   You need your own Minecraft: Java Edition account. The Software downloads Minecraft from Mojang's servers, and your
+   use of Minecraft is governed by the Minecraft End User License Agreement (https://www.minecraft.net/eula).
+   Minecraft is a trademark of Mojang Synergies AB. The Software is not an official Minecraft product and is not
+   approved by or associated with Mojang or Microsoft.
+
+4. Third-party software and content
+
+   The Software includes open-source components, which remain under their own licenses; among them Electron and
+   Chromium, whose license texts are installed with the Software (LICENSE.electron.txt and LICENSES.chromium.html in
+   its installation folder). The mods, resource packs and shaders the Software installs belong to their authors and
+   are downloaded under their own licenses, mostly from Modrinth.
+
+5. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+   WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE EXTENT PERMITTED BY LAW,
+   IN NO EVENT SHALL HEMISPHERE SMP BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+   CONNECTION WITH THE SOFTWARE OR ITS USE. Nothing in this license limits the rights you have under the consumer law
+   of your country.
+
+6. Questions
+
+   For any question about this license, or to ask for a permission, contact the Hemisphere staff on Discord:
+   https://discord.gg/m3FGGUF
